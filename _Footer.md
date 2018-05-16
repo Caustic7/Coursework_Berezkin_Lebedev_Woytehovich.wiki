@@ -1,2 +1,2 @@
 Интерфейс:
-https://ninjamock.com/Designer/Workplace/47434499/Page1
+https://ninjamock.com/s/GD5S3Rx
